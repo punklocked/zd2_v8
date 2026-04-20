@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Food Watch</string>
+    <string name="welcome_title">Food Watch</string>
+    <string name="welcome_subtitle">Авторизация для быстрого заказа еды</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_phone">Телефон</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_city">Город</string>
+    <string name="hint_street">Улица</string>
+    <string name="hint_house">Дом / квартира</string>
+    <string name="hint_comment">Комментарий к доставке</string>
+    <string name="button_login">Войти</string>
+    <string name="button_save_continue">Сохранить и продолжить</string>
+    <string name="button_add_order">Добавить в заказ</string>
+    <string name="button_open_orders">Мои заказы</string>
+    <string name="button_clear_orders">Очистить</string>
+    <string name="menu_title">Меню</string>
+    <string name="menu_subtitle">Выберите категорию и добавьте блюдо</string>
+    <string name="orders_title">Корзина</string>
+    <string name="orders_empty">Пока нет выбранных блюд</string>
+    <string name="price_template">%1$d ₽</string>
+    <string name="order_total">Итого: %1$d ₽</string>
+    <string name="user_saved">Пользователь сохранён</string>
+    <string name="profile_saved">Данные доставки сохранены</string>
+    <string name="dish_added">Блюдо добавлено в заказ</string>
+    <string name="orders_cleared">Заказы очищены</string>
+    <string name="field_required">Заполните все обязательные поля</string>
+    <string name="hello_user">Здравствуйте, %1$s</string>
+</resources>

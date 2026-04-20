@@ -1,0 +1,10 @@
+<resources>
+    <color name="food_primary">#C94F26</color>
+    <color name="food_primary_dark">#8D2D0F</color>
+    <color name="food_accent">#F5B13D</color>
+    <color name="food_bg">#FFF7EF</color>
+    <color name="food_surface">#FFFFFFFF</color>
+    <color name="food_text">#2D201B</color>
+    <color name="food_subtext">#7A655D</color>
+    <color name="food_danger">#B3261E</color>
+</resources>

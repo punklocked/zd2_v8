@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.FoodWatch" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/food_primary</item>
+        <item name="colorPrimaryVariant">@color/food_primary_dark</item>
+        <item name="colorSecondary">@color/food_accent</item>
+        <item name="android:statusBarColor">@color/food_primary_dark</item>
+        <item name="android:windowBackground">@color/food_bg</item>
+        <item name="android:textColorPrimary">@color/food_text</item>
+        <item name="android:textColorSecondary">@color/food_subtext</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorOnSecondary">@color/food_text</item>
+        <item name="colorSurface">@color/food_surface</item>
+        <item name="colorOnSurface">@color/food_text</item>
+        <item name="android:navigationBarColor" tools:targetApi="o_mr1">@color/food_bg</item>
+    </style>
+</resources>

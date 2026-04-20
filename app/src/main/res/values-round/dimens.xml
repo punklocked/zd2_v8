@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="screen_padding_horizontal">24dp</dimen>
+    <dimen name="screen_padding_vertical">28dp</dimen>
+    <dimen name="screen_card_max_width">300dp</dimen>
+    <dimen name="category_tile_width">76dp</dimen>
+    <dimen name="category_tile_height">72dp</dimen>
+</resources>
